@@ -4,7 +4,7 @@ def connect_db():
     mydb = mysql.connector.connect(
         host = "localhost",
         user = "root",
-        password = "Atarv@12",
+        password = "Password",
         db = "jobscraping"
     )
 
